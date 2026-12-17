@@ -1,0 +1,68 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px ;
+}
+
+ol {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.download {
+    background-color: rgb(88, 47, 47);
+    color: antiquewhite;
+    border-radius: 25px;
+    width: 100px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.google{
+    display: flex;
+    height: 20vh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+.center {
+    display: flex;
+    height: 80vh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.between {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.macos {
+    padding: 15px;
+    border-radius: 30px;
+    font-size: 16px;
+    color: white;
+    background-color: rgb(96, 39, 39);
+}
+.expolre {
+    padding: 15px;
+    border-radius: 30px;
+    font-size: 16px;
+    color: rgb(121, 28, 28);
+    background-color: rgb(149, 136, 162);
+}
