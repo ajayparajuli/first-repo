@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABC College</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College</h1>
+        <p>Welcome to Lumbini College</p>
+
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#courses">Courses</a> |
+            <a href="#gallery">Gallery</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <section id="home">
+        <h2>Home</h2>
+        <p>Welcome to ABC College Website.</p>
+        <div>
+            We provide quality education for students.
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="about">
+        <h2>About Our College</h2>
+
+        <p>
+            ABC College was established to provide
+            <b>quality education</b> and a better future.
+        </p>
+
+        <p>
+            Our college focuses on <i>practical learning</i>
+            and <u>student development</u>.
+        </p>
+
+        <img src="college.jpg" alt="College Image"
+             width="300" height="150">
+
+        <p>
+            Visit our
+            <a href="https://www.google.com">Google Website</a>
+        </p>
+
+        <span>Education is the key to success.</span>
+    </section>
+
+    <hr>
+
+    <section id="courses">
+        <h2>Available Courses</h2>
+
+        <h3>Ordered List</h3>
+        <ol>
+            <li>BCA</li>
+            <li>BBS</li>
+            <li>BIM</li>
+        </ol>
+
+        <h3>Unordered List</h3>
+        <ul>
+            <li>Science</li>
+            <li>Management</li>
+            <li>Computer</li>
+        </ul>
+
+        <h3>Nested List</h3>
+        <ul>
+            <li>Computer Courses
+                <ol>
+                    <li>BCA</li>
+                    <li>BIM</li>
+                </ol>
+            </li>
+            <li>Management Courses
+                <ol>
+                    <li>BBS</li>
+                    <li>BBA</li>
+                </ol>
+            </li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Student Marks</h2>
+
+        <table border="1">
+            <caption>Student Marksheet</caption>
+
+            <tr>
+                <th rowspan="2">Name</th>
+                <th colspan="2">Marks</th>
+            </tr>
+
+            <tr>
+                <th>HTML</th>
+                <th>CSS</th>
+            </tr>
+
+            <tr>
+                <td>Ram</td>
+                <td>85</td>
+                <td>90</td>
+            </tr>
+
+            <tr>
+                <td>Shyam</td>
+                <td>80</td>
+                <td>88</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+        <h2>Student Registration Form</h2>
+
+        <form>
+
+            Name:
+            <input type="text" name="name"><br><br>
+
+            Email:
+            <input type="email" name="email"><br><br>
+
+            Password:
+            <input type="password" name="password"><br><br>
+
+            Gender:
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <br><br>
+
+            Hobbies:
+            <input type="checkbox"> Reading
+            <input type="checkbox"> Sports
+            <input type="checkbox"> Music
+            <br><br>
+
+            Date of Birth:
+            <input type="date" name="dob"><br><br>
+
+            Select Course:
+            <select name="course">
+                <option>BCA</option>
+                <option>BBS</option>
+                <option>BIM</option>
+            </select>
+            <br><br>
+
+            Address:
+            <textarea rows="3" cols="25"></textarea>
+            <br><br>
+
+            Upload Photo:
+            <input type="file">
+            <br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+        </form>
+    </section>
+
+    <hr>
+
+    <section id="gallery">
+        <h2>College Gallery</h2>
+
+        <h3>Audio</h3>
+        <audio controls>
+            <source src="audio.mp3" type="audio/mpeg">
+        </audio>
+
+        <h3>Video</h3>
+        <video width="300" height="200" controls>
+            <source src="video.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Our Location</h2>
+
+        <iframe
+            src="https://maps.google.com/maps?q=Kathmandu&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            width="400" height="250">
+        </iframe>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>Copyright &copy; 2026 ABC College</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.first{
+    background-color: rgb(41, 41, 84);
+    height: 940px;
+}
+.zylker{
+    display: flex;
+    color: white;
+    padding-left: 145px;
+    height: 89px;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 3%;
+}
+.drive{
+   font-size: 28px;
+   color: white;
+}
+.form{
+    text-align:start ;
+    background-color: rgb(86, 111, 133);
+    font-size: 20px;
+    color: rgb(198, 193, 193);   
+}
+.book{
+    text-align: center;
+    background-color: rgb(218, 199, 199);
+    color: rgb(25, 25, 161);
+    width: 160px;
+    border-radius: 20px;
+}
